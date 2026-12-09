@@ -1,0 +1,1 @@
+When the bug vanishes under the debugger, stop hunting the code and check the clock, the cache, and which environment you're actually in — heisenbugs live in the gaps between them.
